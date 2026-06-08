@@ -22,7 +22,6 @@ Clone this repository, then run:
 ```bash
 python -m pip install -e .
 ```
-
 ## Usage
 
 Check the current directory:
@@ -30,19 +29,16 @@ Check the current directory:
 ```bash
 repo-scout
 ```
-
 Check another repository:
 
 ```bash
 repo-scout /path/to/project
 ```
-
 Print JSON output:
 
 ```bash
 repo-scout --json
 ```
-
 ## Example
 
 ```text
@@ -55,7 +51,6 @@ Score: 7/10
 [warn] Contributing guide: Missing CONTRIBUTING.md
 [pass] Tests: Found tests/
 ```
-
 ## Checks
 
 Repo Scout currently checks for:
